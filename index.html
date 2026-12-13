@@ -299,6 +299,9 @@ body.f-kgl .card[data-area='out'],body.f-out .card[data-area='kgl']{display:none
 .hero3 h1 .hl{font-size:66px;line-height:1.02;background-size:100% 100%}
 @media (max-width:900px){.hero3 h1 .hl{font-size:50px}}
 @media (max-width:600px){.hero3 h1 .hl{font-size:34px}}
+/* inside the Google Site, Google's own menu is the only menu */
+.embedded .hnav{display:none}
+.embedded .hero3 .hcenter{padding-top:40px}
 
 </style></head><body><div class='wrap'>
 <header class='hero hero3' id='top'><nav class='hnav'><a class='brand' href='#top'><span>📍</span>Things to Do in Rwanda</a><div class='hlinks'><a href='#top' data-f='all' class='on'>Home</a><a href='#d2026-12-13' data-f='kgl'>Events in Kigali</a><a href='#d2026-12-13' data-f='out'>Events outside Kigali</a><a href='https://sites.google.com/view/events-activities-kigali-today/about-us' target='_blank' rel='noopener'>About us</a><a href='https://sites.google.com/view/events-activities-kigali-today/contact-us' target='_blank' rel='noopener'>Contact us</a></div></nav><div class='hcenter'><h1><span class='h1a'>Don't spend the whole day at home.</span><span class='hl'>A lot is happening in<br>Kigali and Rwanda.</span></h1><div class='stats'><a class='stat s1' href='#d2026-12-13' data-f='all'><i aria-hidden='true'>⚡</i><b data-n='18'>18</b><span>Events happening today</span></a><a class='stat s3' href='#week'><i aria-hidden='true'>🗓️</i><b data-n='18'>18</b><span>Events happening this week</span></a><a class='stat s4' href='#d2026-12-13'><i aria-hidden='true'>🎟️</i><span class='fr'><b data-n='5'>5</b><span>free events today</span></span><span class='fr'><b data-n='5'>5</b><span>free events this week</span></span></a></div><a class='ttlink' href='https://www.tiktok.com/@next_move_rw' target='_blank' rel='noopener'><span class='tti' aria-hidden='true'>♪</span>Watch the roundups on TikTok <b>@next_move_rw</b> ↗</a></div></header>
@@ -324,4 +327,5 @@ function step(d){var s=tr.querySelector('.cslide');if(!s)return;var w=s.getBound
 if(d>0&&tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4){tr.scrollTo({left:0,behavior:'smooth'});}else if(d<0&&tr.scrollLeft<=4){tr.scrollTo({left:tr.scrollWidth,behavior:'smooth'});}else{tr.scrollBy({left:d*w,behavior:'smooth'});}}
 document.querySelector('.cnext').onclick=function(){step(1);};document.querySelector('.cprev').onclick=function(){step(-1);};
 if(rm)return;var paused=false;tr.addEventListener('mouseenter',function(){paused=true;});tr.addEventListener('mouseleave',function(){paused=false;});tr.addEventListener('touchstart',function(){paused=true;},{passive:true});
-setInterval(function(){if(!paused&&!document.hidden)step(1);},3500);})();</script></body></html>
+setInterval(function(){if(!paused&&!document.hidden)step(1);},3500);})();(function(){if(location.hostname.indexOf('github.io')<0&&location.protocol!=='file:'&&location.hostname!=='localhost'){document.documentElement.classList.add('embedded');}
+var m=location.search.match(/[?&]f=(kgl|out)\b/);if(m){var a=document.querySelector(".hlinks a[data-f='"+m[1]+"']");if(a)setTimeout(function(){a.click();},50);}})();</script></body></html>
